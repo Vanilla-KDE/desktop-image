@@ -37,6 +37,8 @@ modules:
         - plasma-discover-backend-flatpak
         - kde-config-fcitx5
 
+        - polkit-kde-agent-1
+
   - name: plasma-build-deps
     type: apt
     sources:
