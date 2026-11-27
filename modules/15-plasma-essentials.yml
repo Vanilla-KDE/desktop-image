@@ -120,11 +120,11 @@ modules:
     sources:
       - type: file
         url: https://github.com/Vanilla-KDE/discover-vso-backend/releases/download/continuous/libvanillavso-backend_amd64.so
-        checksum: 404d14a2b0ec6b4d48e38d27fe61920d1eec489111e7f7565db807d54fdc7027
+        checksum: d2a04d617488ec4fcad0922223a443ae5c23e5c2910a18e0b8e2010a15b241fa
         only-arches: [amd64]
       - type: file
         url: https://github.com/Vanilla-KDE/discover-vso-backend/releases/download/continuous/libvanillavso-backend_arm64.so
-        checksum: 2403da3728aa3f4ee5d095c10317a2d0c05a40a23b0bc71cc93f7ad6669fa3ad
+        checksum: 434aabd28512bce06e23cb426af36c08f1b8cf316827985742700169d5b0642f
         only-arches: [arm64]
     commands:
       - ARCH=$(dpkg --print-architecture)
@@ -137,11 +137,11 @@ modules:
     sources:
       - type: file
         url: https://github.com/Vanilla-KDE/discover-vso-backend/releases/download/continuous/vanillavso_kauth_helper_amd64.bin
-        checksum: 5bc557615e3ad91fab49c30818c480d91c426aa3bedee706a947cd6d8a8d7467
+        checksum: 93cac24c11642680c445e4c314550a50763b4d41d1e9e6a6ee24b8a7025499ad
         only-arches: [amd64]
       - type: file
         url: https://github.com/Vanilla-KDE/discover-vso-backend/releases/download/continuous/vanillavso_kauth_helper_arm64.bin
-        checksum: a1cae731b27cb961d899b68c4dc254522cfd89f3ea57f5a75ab4f39910540f29
+        checksum: 52d54bb0cedfc864dd82d085c2c477973a778d817530898e9f52b5cf4f132506
         only-arches: [arm64]
     commands:
       - ARCH=$(dpkg --print-architecture)      
